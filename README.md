@@ -11,7 +11,7 @@ Esta rama almacena las guías oficiales en PDF de **ArchiMaker** organizadas por
 
 | Versión | Fecha | Guía de Uso | Guía de Instalación (Alumnos) |
 | :--- | :---: | :--- | :--- |
-| **v0.12.1** | 2026-12-28 | [Guía de Uso (v0.12.1)](https://github.com/DanielTrabas/archi-maker-releases/blob/ayuda/v0.12.1/ArchiMaker-Guia-de-Uso-v0.12.1.pdf) | [Guía de Instalación Alumnos (v0.12.1)](https://github.com/DanielTrabas/archi-maker-releases/blob/ayuda/v0.12.1/ArchiMaker-Guia-Instalacion-Alumnos-v0.12.1.pdf) |
+| **v0.12.1** | 2026-12-29 | [Guía de Uso (v0.12.1)](https://github.com/DanielTrabas/archi-maker-releases/blob/ayuda/v0.12.1/ArchiMaker-Guia-de-Uso-v0.12.1.pdf) | [Guía de Instalación Alumnos (v0.12.1)](https://github.com/DanielTrabas/archi-maker-releases/blob/ayuda/v0.12.1/ArchiMaker-Guia-Instalacion-Alumnos-v0.12.1.pdf) |
 
 ---
 
