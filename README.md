@@ -32,7 +32,7 @@
 
 ---
 
-## Descarga Directa — Última Versión (`v0.12.1` · 2026-12-28)
+## Descarga Directa — Última Versión (`v0.12.1` · 2026-12-29)
 
 Consulta todos los detalles y archivos en la página de la release: [**v0.12.1**](https://github.com/DanielTrabas/archi-maker-releases/releases/tag/v0.12.1)
 
@@ -93,7 +93,7 @@ Si quieres generar diagramas, documentación y traducciones sin depender de APIs
 
 | Versión | Fecha | Novedades Principales | Guías PDF |
 | :--- | :---: | :--- | :---: |
-| [**v0.12.1**](https://github.com/DanielTrabas/archi-maker-releases/releases/tag/v0.12.1) | 2026-12-28 | Relevo automático de puerto entre versiones, reinicio en caliente tras actualizar o hacer rollback, traducción en segundo plano con 3 motores, PDF A4 editorial con anexos y más de 1.600 iconos oficiales AWS/Azure/GCP integrados. | [Guías PDF](https://github.com/DanielTrabas/archi-maker-releases/tree/ayuda/v0.12.1) |
+| [**v0.12.1**](https://github.com/DanielTrabas/archi-maker-releases/releases/tag/v0.12.1) | 2026-12-29 | ArchiMaker v0.12.1 - Reliable Self-Update Hot-Restart & macOS DMG Version Handoff | [Guías PDF](https://github.com/DanielTrabas/archi-maker-releases/tree/ayuda/v0.12.1) |
 
 ---
 

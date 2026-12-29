@@ -1,7 +1,7 @@
 [
   {
     "tag": "v0.12.1",
-    "date": "2026-12-28",
-    "summary": "Relevo automático de puerto entre versiones, reinicio en caliente tras actualizar o hacer rollback, traducción en segundo plano con 3 motores, PDF A4 editorial con anexos y más de 1.600 iconos oficiales AWS/Azure/GCP integrados."
+    "date": "2026-12-29",
+    "summary": "ArchiMaker v0.12.1 - Reliable Self-Update Hot-Restart & macOS DMG Version Handoff"
   }
 ]
